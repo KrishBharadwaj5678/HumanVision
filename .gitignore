@@ -16,6 +16,7 @@ ENV/
 
 # Outputs
 .rfdetr_output/
+rfdetr_output/
 
 # Distribution / packaging
 build/
