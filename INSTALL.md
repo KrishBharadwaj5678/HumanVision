@@ -17,8 +17,8 @@ The existing virtual environment was created with Python 3.10.10. Using Python 3
 Open PowerShell in the directory where you want to store the project, then run:
 
 ```powershell
-git clone https://github.com/KrishBharadwaj5678/VisionGuard.git
-cd VisionGuard
+git clone https://github.com/KrishBharadwaj5678/HumanVision.git
+cd HumanVision
 ```
 
 ## 2. Create a virtual environment
