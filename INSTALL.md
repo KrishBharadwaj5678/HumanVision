@@ -17,14 +17,8 @@ The existing virtual environment was created with Python 3.10.10. Using Python 3
 Open PowerShell in the directory where you want to store the project, then run:
 
 ```powershell
-git clone <repository-url>
-cd person-detection-rfdetr
-```
-
-If the project is already downloaded, open the project directory in PowerShell:
-
-```powershell
-cd C:\Users\<username>\Desktop\Python\person-detector
+git clone https://github.com/KrishBharadwaj5678/VisionGuard.git
+cd VisionGuard
 ```
 
 ## 2. Create a virtual environment
