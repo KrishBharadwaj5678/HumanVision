@@ -48,7 +48,7 @@ HumanVision is an AI-powered person detection system that detects and identifies
 
 ## <img src="https://github.com/KrishBharadwaj5678/HumanVision/raw/main/readme/gifs/gettingStarted.gif" width="35"/> Getting Started
 
-For detailed installation instructions, dependencies, setup, and usage, check out the [INSTALL.md](https://github.com/KrishBharadwaj5678/HumanVision/raw/main/installation/INSTALL.md) guide.
+For detailed installation instructions, dependencies, setup, and usage, check out the [INSTALL.md](installation/INSTALL.md) guide.
 
 <img src="https://github.com/KrishBharadwaj5678/HumanVision/raw/main/readme/gifs/divider.gif" width="100%"/>
 
