@@ -23,6 +23,8 @@ HumanVision is an AI-powered person detection system that detects and identifies
 <img width="800" height="500" alt="HumanVisionDemo" src="https://github.com/KrishBharadwaj5678/HumanVision/raw/main/outputs/images/detection.jpg" />
 </p>
 
+<img src="https://github.com/KrishBharadwaj5678/HumanVision/raw/main/readme/gifs/divider.gif" width="100%"/>
+
 ## <img src="https://github.com/KrishBharadwaj5678/HumanVision/raw/main/readme/gifs/features.gif" width="35"/> Features
 
 | Feature                         | Description                                                   |
