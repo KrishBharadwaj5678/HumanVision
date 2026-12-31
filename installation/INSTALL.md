@@ -14,11 +14,11 @@ The existing virtual environment was created with Python 3.10.10. Using Python 3
 
 ## 1. Clone the project
 
-Open PowerShell in the directory where you want to store the project, then run:
-
 ```powershell
 git clone https://github.com/KrishBharadwaj5678/HumanVision.git
 ```
+
+Navigate into the project directory:
 
 ```powershell
 cd HumanVision
@@ -65,8 +65,6 @@ For a GPU setup, install the PyTorch build that matches your NVIDIA driver and C
 python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
 ```
 
-Do not install both `opencv-python` and `opencv-python-headless` unless you specifically need the headless build for a server environment. This project uses OpenCV windows, so `opencv-python` is the appropriate default for local Windows use.
-
 ## 5. Verify the installation
 
 ```powershell
@@ -91,8 +89,6 @@ The trained checkpoints and metrics are saved to `rfdetr_output`.
 Edit [config.py](config.py) as needed.
 
 ## 8. Run detection
-
-With the virtual environment active, run one of the following from the project directory.
 
 ### Detect people in an image
 
