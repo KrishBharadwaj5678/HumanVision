@@ -1,6 +1,6 @@
 # Installation
 
-This project is a person detection system based on RF-DETR. It supports images, local videos, a webcam, RTSP CCTV streams, and YouTube live streams.
+This project is an AI-powered person detection system built using RF-DETR. It supports multiple input sources including images, local video files, webcams, RTSP-based CCTV cameras, and YouTube live streams.
 
 ## Requirements
 
