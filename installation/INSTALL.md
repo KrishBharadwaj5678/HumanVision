@@ -12,19 +12,16 @@ This project is a person detection system based on RF-DETR. It supports images, 
 
 The existing virtual environment was created with Python 3.10.10. Using Python 3.10 is recommended for the most compatible setup.
 
-## 1. Clone or download the project
+## 1. Clone the project
 
 Open PowerShell in the directory where you want to store the project, then run:
 
 ```powershell
-git clone <repository-url>
-cd person-detection-rfdetr
+git clone https://github.com/KrishBharadwaj5678/HumanVision.git
 ```
 
-If the project is already downloaded, open the project directory in PowerShell:
-
 ```powershell
-cd C:\Users\<username>\Desktop\Python\person-detector
+cd HumanVision
 ```
 
 ## 2. Create a virtual environment
